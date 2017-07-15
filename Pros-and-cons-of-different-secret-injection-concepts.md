@@ -35,4 +35,4 @@ Instead of calling the normal main process from the docker container, call a wra
 * On container crash, either get a new token from the controller or used a cached on (emptyDir) and validate it’s still valid.
 
 ## Con: 
-## Image running need to “extend” a base image container that wrapper program (unless we inject it with an init-container when using kubernetes)
+* Image running need to “extend” a base image container that wrapper program (unless we inject it with an init-container when using kubernetes)
