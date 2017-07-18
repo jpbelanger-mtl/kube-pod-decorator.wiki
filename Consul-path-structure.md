@@ -2,7 +2,7 @@
 This describes the path structure in consul for the  
 * config/
   * kube-pod-decorator/
-    * <env>
+    * \<env>/
       * \<app name>/
         * config
         * files/
